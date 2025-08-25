@@ -56,6 +56,7 @@ class Home extends CI_Controller
                 $this->session->set_flashdata('error', '❌ Error in form submission.');
             }
         redirect('home#contact');
+        //htfuyh
         }
     }
 }
